@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Chi Tiêu VIP",
+    "slug": "chi-tieu",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1528"
+    },
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.duvansi.chitieu",
+      "versionCode": 8,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1528"
+      },
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "CAMERA"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.duvansi.chitieu",
+      "buildNumber": "8",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Cho phép ứng dụng dùng Face ID để mở khóa, xóa giao dịch và tất toán an toàn.",
+        "NSPhotoLibraryUsageDescription": "Cho phép ứng dụng truy cập thư viện ảnh để đổi ảnh đại diện.",
+        "NSPhotoLibraryAddUsageDescription": "Cho phép ứng dụng lưu ảnh đại diện và mã QR.",
+        "NSCameraUsageDescription": "Cho phép ứng dụng sử dụng máy ảnh để chụp ảnh đại diện.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8bff270b-89c3-495a-b853-4a245e40fc37"
+      }
+    },
+    "owner": "duvansi",
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cho phép ứng dụng truy cập thư viện ảnh để đổi ảnh đại diện.",
+          "cameraPermission": "Cho phép ứng dụng sử dụng máy ảnh để chụp ảnh đại diện."
+        }
+      ]
+    ]
+  }
+}
